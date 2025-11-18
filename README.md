@@ -6,6 +6,10 @@ An intelligent AI-powered WhatsApp bot that brings conversational AI capabilitie
 ![AI](https://img.shields.io/badge/AI-Google%20Gemini%202.0-orange.svg)
 ![WhatsApp](https://img.shields.io/badge/WhatsApp-Integration-25D366.svg)
 
+> 📌 **Note:** This is a public documentation-only repository.  
+> The actual source code lives in a **private repository** and is not open source at the moment.
+
+
 ## ✨ What is this?
 
 This project demonstrates a sophisticated AI assistant that integrates seamlessly with WhatsApp. Users can interact with the bot using simple trigger commands, and it responds with intelligent, context-aware answers powered by Google's latest Gemini AI model.
